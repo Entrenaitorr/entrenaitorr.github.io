@@ -23,8 +23,18 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
   .ea-hero{flex-direction:column !important}
   .ea-h1{font-size:40px !important}
   .ea-hero{gap:36px !important}
-  .ea-phone-wrap{flex:0 0 auto !important}
   .ea-phone{width:210px !important;border-radius:32px !important;border-width:7px !important}
+  .ea-incl-top{flex-direction:column !important;align-items:flex-start !important}
+  .ea-incl-top .ea-phone-wrap{align-self:center !important}
+  #inicio{position:relative;overflow:hidden;padding-top:120px !important;padding-bottom:64px !important}
+  .ea-herovid-wrap{position:absolute !important;inset:0;z-index:0}
+  .ea-herovid{width:100% !important;height:100% !important;border-radius:0 !important;border:0 !important;box-shadow:none !important}
+  .ea-herovid-ov{display:block !important}
+  .ea-hero-txt{position:relative;z-index:1}
+  .ea-stats{flex-wrap:nowrap !important;gap:10px !important;padding:24px 0 !important}
+  .ea-stats>div{flex:1 1 0}
+  .ea-stat-n{font-size:24px !important;white-space:nowrap}
+  .ea-stat-t{font-size:12.5px !important}
   .ea-h2{font-size:36px !important}
   .ea-sec{padding:64px 20px !important}
   .ea-plans{flex-direction:column !important;align-items:center !important;gap:30px !important}
@@ -57,7 +67,7 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
 <!-- HERO -->
 <section id="inicio" class="ea-sec" style="padding: 88px 24px 72px">
 <div class="ea-hero" style="max-width: 1160px; margin: 0 auto; display: flex; align-items: center; gap: 56px">
-<div style="flex: 1 1 560px; min-width: 0">
+<div class="ea-hero-txt" style="flex: 1 1 560px; min-width: 0">
 <div style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; background: #0a2628; border: 1px solid #11484a; color: #3fc3c5; font-size: 13px; font-weight: 600; letter-spacing: .02em">Asesoría online 1 a 1</div>
 <h1 class="ea-h1" style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: 68px; line-height: 1.02; margin: 20px 0 18px; color: #ffffff">Gana músculo visible en 90 días, sin rutinas extremas</h1>
 <p style="font-size: 19px; line-height: 1.6; color: #b7c3c6; margin: 0 0 30px; max-width: 560px">Para hombres de más de 25 años. Entrenamiento hecho para ti, dieta flexible y seguimiento personal, todo desde tu propia app.</p>
@@ -72,12 +82,22 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
 </div>
 </div>
 
-<!-- Phone mockup -->
-<div class="ea-phone-wrap" style="flex: 0 0 320px; display: flex; justify-content: center">
-<div class="ea-phone" style="width: 300px; border-radius: 44px; background: #050809; border: 10px solid #1d2a2e; box-shadow: 0 30px 80px rgba(5,135,137,.25); overflow: hidden; line-height: 0">
-<img src="img/app-dia.jpg" width="280" height="560" alt="Captura de la app de Entrenaitor: día de entrenamiento con las series de la semana y lo que hiciste la semana anterior" style="width: 100%; height: auto; display: block">
+<!-- Vídeo entrenando -->
+<div class="ea-herovid-wrap" style="flex: 0 0 320px; display: flex; justify-content: center">
+<div class="ea-herovid" style="position: relative; width: 300px; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; border: 1px solid #1c2a2e; box-shadow: 0 30px 80px rgba(5,135,137,.25); background: #050809">
+<video autoplay muted loop playsinline preload="metadata" poster="img/hero.jpg" aria-label="Aitor entrenando en el gimnasio" style="width: 100%; height: 100%; object-fit: cover; display: block"><source src="img/hero.mp4" type="video/mp4"></video>
+<div class="ea-herovid-ov" style="display: none; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,16,18,.45) 0%, rgba(11,16,18,.66) 45%, rgba(11,16,18,.94) 100%)"></div>
 </div>
 </div>
+</div>
+</section>
+
+<!-- CIFRAS -->
+<section style="padding: 0 24px; border-top: 1px solid #1c2a2e">
+<div class="ea-stats" style="max-width: 1160px; margin: 0 auto; padding: 30px 0; display: flex; flex-wrap: wrap; justify-content: space-around; gap: 28px; text-align: center">
+<div><div class="ea-stat-n" style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: 46px; line-height: 1; color: #3fc3c5">+15 años</div><div class="ea-stat-t" style="color: #a7b4b7; font-size: 15px; margin-top: 6px">entrenando</div></div>
+<div><div class="ea-stat-n" style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: 46px; line-height: 1; color: #3fc3c5">2 años</div><div class="ea-stat-t" style="color: #a7b4b7; font-size: 15px; margin-top: 6px">de preparación para competir</div></div>
+<div><div class="ea-stat-n" style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: 46px; line-height: 1; color: #3fc3c5">2 másteres</div><div class="ea-stat-t" style="color: #a7b4b7; font-size: 15px; margin-top: 6px">en Trainologym</div></div>
 </div>
 </section>
 
@@ -135,9 +155,18 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
 <!-- QUE INCLUYE -->
 <section id="incluye" class="ea-sec" style="padding: 88px 24px; background: #0e1517; border-top: 1px solid #1c2a2e; border-bottom: 1px solid #1c2a2e">
 <div style="max-width: 1160px; margin: 0 auto">
+<div class="ea-incl-top" style="display: flex; align-items: center; gap: 48px; margin-bottom: 36px">
+<div style="flex: 1 1 auto; min-width: 0">
 <div style="color: #3fc3c5; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Qué incluye</div>
 <h2 class="ea-h2" style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: 46px; margin: 8px 0 12px; color: #ffffff">Todo lo que necesitas, en tu propia app</h2>
-<p style="color: #a7b4b7; font-size: 17px; line-height: 1.6; margin: 0 0 36px; max-width: 680px">Nada de PDF perdidos en WhatsApp. Abres el móvil y tienes tu rutina, tu dieta y tu progreso.</p>
+<p style="color: #a7b4b7; font-size: 17px; line-height: 1.6; margin: 0; max-width: 680px">Nada de PDF perdidos en WhatsApp. Abres el móvil y tienes tu rutina, tu dieta y tu progreso.</p>
+</div>
+<div class="ea-phone-wrap" style="flex: 0 0 260px; display: flex; justify-content: center">
+<div class="ea-phone" style="width: 240px; border-radius: 44px; background: #050809; border: 10px solid #1d2a2e; box-shadow: 0 30px 80px rgba(5,135,137,.25); overflow: hidden; line-height: 0">
+<img src="img/app-dia.jpg" width="280" height="560" alt="Captura de la app de Entrenaitor: día de entrenamiento con las series de la semana y lo que hiciste la semana anterior" style="width: 100%; height: auto; display: block">
+</div>
+</div>
+</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
 <div style="background: #111a1d; border: 1px solid #1c2a2e; border-radius: 18px; padding: 22px; display: flex; gap: 14px">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3fc3c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 26px"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>
