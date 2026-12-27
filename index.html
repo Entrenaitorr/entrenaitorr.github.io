@@ -21,7 +21,10 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
 @media (max-width:820px){
   .ea-nav-links{display:none !important}
   .ea-hero{flex-direction:column !important}
-  .ea-h1{font-size:46px !important}
+  .ea-h1{font-size:40px !important}
+  .ea-hero{gap:36px !important}
+  .ea-phone-wrap{flex:0 0 auto !important}
+  .ea-phone{width:210px !important;border-radius:32px !important;border-width:7px !important}
   .ea-h2{font-size:36px !important}
   .ea-sec{padding:64px 20px !important}
   .ea-plans{flex-direction:column !important;align-items:center !important;gap:30px !important}
@@ -70,8 +73,8 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
 </div>
 
 <!-- Phone mockup -->
-<div style="flex: 0 0 320px; display: flex; justify-content: center">
-<div style="width: 300px; border-radius: 44px; background: #050809; border: 10px solid #1d2a2e; box-shadow: 0 30px 80px rgba(5,135,137,.25); overflow: hidden; line-height: 0">
+<div class="ea-phone-wrap" style="flex: 0 0 320px; display: flex; justify-content: center">
+<div class="ea-phone" style="width: 300px; border-radius: 44px; background: #050809; border: 10px solid #1d2a2e; box-shadow: 0 30px 80px rgba(5,135,137,.25); overflow: hidden; line-height: 0">
 <img src="img/app-dia.jpg" width="280" height="560" alt="Captura de la app de Entrenaitor: día de entrenamiento con las series de la semana y lo que hiciste la semana anterior" style="width: 100%; height: auto; display: block">
 </div>
 </div>
@@ -167,7 +170,7 @@ a{color:#3fc3c5}a:hover{color:#7ad8d9}
 <!-- SOBRE MI -->
 <section class="ea-sec" style="padding: 88px 24px">
 <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
-<img src="img/aitor.jpg" alt="Aitor, entrenador personal de Entrenaitor" style="flex: 0 0 320px; width: 320px; height: 320px; border-radius: 24px; object-fit: cover; display: block; border: 1px solid #1c2a2e">
+<img src="img/aitor.jpg" alt="Aitor entrenando en press de hombro en máquina" style="flex: 0 0 320px; width: 320px; height: 320px; border-radius: 24px; object-fit: cover; display: block; border: 1px solid #1c2a2e">
 <div style="flex: 1 1 420px; min-width: 0">
 <div style="color: #3fc3c5; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Quién soy</div>
 <h2 class="ea-h2" style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: 46px; margin: 8px 0 16px; color: #ffffff">Soy Aitor, entrenador personal</h2>
